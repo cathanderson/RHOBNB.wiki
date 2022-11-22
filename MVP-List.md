@@ -1,6 +1,6 @@
 ## MVP List
 
-### **1. Hosting on Render (1 day)**
+### **1. Hosting on Render (0.5 day)**
 
 ### **2. Account Creation/User Authentication (2 days)**
 
@@ -21,10 +21,16 @@
 + Users can create reservations based on calendar input fields on listing pages
 + Users can also view, edit, and delete other existing reservations
 
-### **5. Locations (2 days)**
+### **5. Locations (3 days)**
 
 + Map is rendered with Google Maps API
++ Map updates based on user input
++ Listings are signified on map by markers similar to those used on the real Airbnb
++ Markers update in accordance with updated/deleted listings
 
-### **6. Reviews (3 days)**
+### **6. Reviews (2 days)**
 
-### **7. Production README (1 day)**
++ Reviews are shown on property listings/user pages (if created in time)
++ Reviews include CRUD functionality
+
+### **7. Production README (0.5 day)**
