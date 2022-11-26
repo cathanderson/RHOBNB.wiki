@@ -18,7 +18,7 @@
 + `has_many reservations`
 + `has_many listings`
 + `has_many reviews`
-</br>
+<br></br>
 
 ## `properties`
 
@@ -41,7 +41,8 @@
 + index on `state`
 + `has_many reservations`
 + `belongs_to host`
-</br>
+<br></br>
+
 ## `reservations`
 
 |  **column name** | **data type** |           **details**          |
@@ -59,7 +60,8 @@
 + index on `property_id`
 + `belongs_to user`
 + `belongs_to property`
-</br>
+<br></br>
+
 ## `reviews`
 
 |  **column name** | **data type** |           **details**          |
