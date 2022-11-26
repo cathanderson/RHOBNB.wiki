@@ -57,4 +57,4 @@
 + index on `guest_id`
 + index on `property_id`
 + `belongs_to user`
-+ `belongs_to listing`
++ `belongs_to property`
