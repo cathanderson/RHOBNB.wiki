@@ -1,7 +1,7 @@
 ## `Users`
 
 |  **column name**  | **data type** |        **details**        |
-|:-----------------:|:-------------:|:-------------------------:|
+|:-----------------|:-------------|:-------------------------|
 | `id`              | bigint        | not null, primary key     |
 | `first_name`      | string        | not null                  |
 | `last_name`       | string        | not null                  |
@@ -16,3 +16,4 @@
 + has_many `reservations`
 + has_many `listings`
 + has_many `reviews`
+
