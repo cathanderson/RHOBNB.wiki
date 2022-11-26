@@ -19,6 +19,7 @@
 + `has_many listings`
 + `has_many reviews`
 </br>
+
 ## `properties`
 
 | **column name** | **data type** |           **details**          |
