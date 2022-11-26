@@ -1,7 +1,9 @@
-## `Users`
+# Postgres Database Schema
+
+## `users`
 
 |  **column name**  | **data type** |        **details**        |
-|:-----------------|:-------------|:-------------------------|
+|:------------------|:--------------|:--------------------------|
 | `id`              | bigint        | not null, primary key     |
 | `first_name`      | string        | not null                  |
 | `last_name`       | string        | not null                  |
@@ -17,10 +19,10 @@
 + `has_many listings`
 + `has_many reviews`
 
-## Listings
+## `properties`
 
 | **column name** | **data type** |           **details**          |
-|:---------------|:-------------|:------------------------------|
+|:----------------|:--------------|:-------------------------------|
 | `id`            | bigint        | not null, primary key          |
 | `host_id`       | bigint        | not null, indexed, foreign key |
 | `property_name` | string        | not null                       |
@@ -37,4 +39,22 @@
 + index on `city`
 + index on `state`
 + `has_many reservations`
-+ `belongs_to host` (user)
++ `belongs_to host`
+
+## `reservations`
+
+|  **column name** | **data type** |           **details**          |
+|:-----------------|:--------------|:-------------------------------|
+| `id`             | bigint        | not null, primary key          |
+| `guest_id`       | bigint        | not null, indexed, foreign key |
+| `property_id`    | bigint        | not null, indexed, foreign key |
+| `check-in-date`  | datetime      | not null                       |
+| `check-out-date` | datetime      | not null                       |
+| `num_guests`     | integer       | not null                       |
+| `created_at`     | datetime      | not null                       |
+| `updated_at`     | datetime      | not null                       |
+
++ index on `guest_id`
++ index on `property-id`
++ `belongs_to user`
++ `belongs_to listing`
