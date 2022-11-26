@@ -13,7 +13,28 @@
 
 + index on `email, unique: true`
 + index on `session_token, unique: true`
-+ has_many `reservations`
-+ has_many `listings`
-+ has_many `reviews`
++ `has_many reservations`
++ `has_many listings`
++ `has_many reviews`
 
+## Listings
+
+| **column name** | **data type** |           **details**          |
+|:---------------|:-------------|:------------------------------|
+| `id`            | bigint        | not null, primary key          |
+| `host_id`       | bigint        | not null, indexed, foreign key |
+| `property_name` | string        | not null                       |
+| `description`   | text          | not null                       |
+| `city`          | string        | not null, indexed              |
+| `state`         | string        | not null, indexed              |
+| `price`         | float         | not null                       |
+| `num_beds`      | integer       | not null                       |
+| `num_baths`     | integer       | not null                       |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
+
++ index on `host_id`
++ index on `city`
++ index on `state`
++ `has_many reservations`
++ `belongs_to host` (user)
