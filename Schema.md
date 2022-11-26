@@ -55,6 +55,6 @@
 | `updated_at`     | datetime      | not null                       |
 
 + index on `guest_id`
-+ index on `property-id`
++ index on `property_id`
 + `belongs_to user`
 + `belongs_to listing`
