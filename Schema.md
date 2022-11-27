@@ -70,9 +70,8 @@
 | `id`             | bigint        | not null, primary key          |
 | `guest_id`       | bigint        | not null, indexed, foreign key |
 | `property_id`    | bigint        | not null, indexed, foreign key |
-| `check-in-date`  | datetime      | not null                       |
-| `check-out-date` | datetime      | not null                       |
-| `num_guests`     | integer       | not null                       |
+| `rating`         | integer       | not null                       |
+| `review`         | text          | not null                       |
 | `created_at`     | datetime      | not null                       |
 | `updated_at`     | datetime      | not null                       |
 
