@@ -31,7 +31,7 @@
       2: {
         id: 2,
         hostId: 2,
-        title: "Kyle and Mauricio's Aspen Lodge",
+        propertyName: "Kyle and Mauricio's Aspen Lodge",
         description: "Steps from the slopes and from the host's favorite hat store, Kemo Sabe.",
         city: "Aspen",
         state: "Colorado",
@@ -43,7 +43,7 @@
     reservations: {
       1: {
         id: 1,
-        userId: 1,
+        guestId: 1,
         propertyId: 2,
         checkInDate: 2023-01-07,
         checkOutDate: 2023-02-07,
@@ -53,7 +53,7 @@
     reviews: {
       1: {
         id: 2,
-        userId: 2,
+        guestId: 2,
         propertyId: 2,
         rating: 5,
         review: "My happy place! So fortunate to be able to visit here with my girlfriends and sister, though it may be a while before we return.",
