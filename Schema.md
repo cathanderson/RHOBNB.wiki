@@ -33,7 +33,7 @@
 | `state`         | string        | not null, indexed              |
 | `price`         | float         | not null                       |
 | `num_beds`      | integer       | not null                       |
-| `num_baths`     | float.        | not null                       |
+| `num_baths`     | float         | not null                       |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
