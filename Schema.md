@@ -10,12 +10,13 @@
 | `email`           | string        | not null, indexed, unique |
 | `password_digest` | string        | not null                  |
 | `session_token`   | string        | not null, indexed, unique |
-| `rh_franchise`    | string        |                           |
+| `rh_franchise`    | string        | indexed                   |
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
 + index on `email, unique: true`
 + index on `session_token, unique: true`
++ index on `rh_franchise`
 + `has_many reservations`
 + `has_many listings`
 + `has_many reviews`
