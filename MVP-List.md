@@ -9,12 +9,12 @@
 + Users can login as a demo user
 + Appropriate forms render for signing in/creating account/logging out based on whether the user is logged in
 
-### **3. Listings (3 days)**
+### **3. Properties (3 days)**
 
-+ Listings owned by current user include all CRUD functionality
-+ Listings include price, description, photos with appropriate formatting/styling
-+ Listings feature seed data based on Real Housewives and their homes
-+ Listings can be viewed by category/region/city (Real Housewives franchise)
++ Properties owned by current user include all CRUD functionality
++ Properties include price, description, photos with appropriate formatting/styling
++ Properties feature seed data based on Real Housewives and their homes
++ Properties can be viewed by category/region/city (Real Housewives franchise)
 
 ### **4. Reservations (2 days)**
 
