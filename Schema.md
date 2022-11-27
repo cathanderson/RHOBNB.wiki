@@ -60,7 +60,7 @@
 
 + index on `guest_id`
 + index on `property_id`
-+ `belongs_to user`
++ `belongs_to guest`
 + `belongs_to property`
 <br></br>
 
@@ -78,5 +78,5 @@
 
 + index on `guest_id`
 + index on `property_id`
-+ `belongs_to user`
++ `belongs_to guest`
 + `belongs_to property`
