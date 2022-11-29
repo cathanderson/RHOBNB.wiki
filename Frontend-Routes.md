@@ -7,7 +7,7 @@
 * `/properties`
   * `PropertyIndex`
 * `/properties/:propertyId`
-  * `PropertyShow`(property reviews index and new reservation form also live here)
+  * `PropertyShow`
     * `PropertyReviewsIndex`
     * `NewReservationForm`
 * `/users/:userId`
