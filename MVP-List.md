@@ -11,7 +11,6 @@
 
 ### **3. Properties (3 days)**
 
-+ Properties owned by current user include all CRUD functionality
 + Properties include price, description, photos with appropriate formatting/styling
 + Properties feature seed data based on Real Housewives and their homes
 + Properties can be viewed by category/region/city (Real Housewives franchise)
