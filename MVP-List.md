@@ -1,5 +1,7 @@
 ## MVP List
 
+RHOBNB is an Airbnb clone that allows users to log in, browse, and reserve the homes of the _Real Housewives_ for their next girls' trip.
+
 ### **1. Hosting on Render (0.5 day)**
 
 ### **2. Account Creation/User Authentication (2 days)**
