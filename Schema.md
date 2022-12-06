@@ -18,7 +18,7 @@
 + index on `session_token, unique: true`
 + index on `rh_franchise`
 + `has_many reservations`
-+ `has_many listings`
++ `has_many properties`
 + `has_many reviews`
 <br></br>
 
