@@ -32,6 +32,5 @@ RHOBNB is an Airbnb clone that allows users to log in, browse, and reserve the h
 ### **6. Reviews (2 days)**
 
 + Reviews are shown on property listings/user pages (if created in time)
-+ Reviews include CRUD functionality
 
 ### **7. Production README (0.5 day)**
