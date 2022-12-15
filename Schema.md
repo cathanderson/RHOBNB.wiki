@@ -26,15 +26,19 @@
 
 | **column name** | **data type** |           **details**          |
 |:----------------|:--------------|:-------------------------------|
-| `id`            | bigint        | not null, primary key          |
-| `host_id`       | bigint        | not null, indexed, foreign key |
+| `id`            | integer       | not null, primary key          |
+| `host_id`       | integer       | not null, indexed, foreign key |
+| `host_name`     | integer       | not null                       |
 | `property_name` | string        | not null                       |
 | `description`   | text          | not null                       |
 | `city`          | string        | not null, indexed              |
 | `state`         | string        | not null, indexed              |
 | `price`         | float         | not null                       |
 | `num_beds`      | integer       | not null                       |
-| `num_baths`     | float         | not null                       |
+| `num_baths`     | integer       | not null                       |
+| `lat`           | integer       | not null                       |
+| `lng`           | integer       | not null                       |
+| `rh_franchise`  | string        | not null                       |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
@@ -49,11 +53,11 @@
 
 |  **column name** | **data type** |           **details**          |
 |:-----------------|:--------------|:-------------------------------|
-| `id`             | bigint        | not null, primary key          |
-| `guest_id`       | bigint        | not null, indexed, foreign key |
-| `property_id`    | bigint        | not null, indexed, foreign key |
-| `check-in-date`  | datetime      | not null                       |
-| `check-out-date` | datetime      | not null                       |
+| `id`             | integer        | not null, primary key          |
+| `guest_id`       | integer       | not null, indexed, foreign key |
+| `property_id`    | integer       | not null, indexed, foreign key |
+| `check_in_date`  | date          | not null                       |
+| `check_out_date` | date          | not null                       |
 | `num_guests`     | integer       | not null                       |
 | `created_at`     | datetime      | not null                       |
 | `updated_at`     | datetime      | not null                       |
@@ -68,13 +72,15 @@
 
 |  **column name** | **data type** |           **details**          |
 |:-----------------|:--------------|:-------------------------------|
-| `id`             | bigint        | not null, primary key          |
-| `guest_id`       | bigint        | not null, indexed, foreign key |
-| `property_id`    | bigint        | not null, indexed, foreign key |
+| `id`             | integer       | not null, primary key          |
+| `guest_id`       | integer       | not null, indexed, foreign key |
+| `property_id`    | integer       | not null, indexed, foreign key |
 | `rating`         | integer       | not null                       |
 | `review`         | text          | not null                       |
 | `created_at`     | datetime      | not null                       |
 | `updated_at`     | datetime      | not null                       |
+| `reviewer_name`  | string        |                                |
+| `review_date`    | string        |                                |
 
 + index on `guest_id`
 + index on `property_id`
