@@ -6,7 +6,7 @@
         id: 1,
         firstName: "Cath",
         lastName: "Anderson",
-        email: "cath@rhobnb.com,
+        email: "cath@rhobnb.com",
       },
       2: {
         id: 2,
