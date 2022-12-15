@@ -13,7 +13,7 @@
         firstName: "Kyle",
         lastName: "Richards",
         email: "iheartmauricio@gmail.com",
-        rhFranchise: "RHOBH",
+        rhFranchise: "rhobh",
       },
     },
     properties: {
@@ -26,7 +26,10 @@
         state: "California",
         price: 500,
         numBeds: 10,
-        numBaths: 8.5,
+        numBaths: 8,
+        lng: -118.49163336580592,
+        lat: 34.13683469820869,
+        rh_franchise: "rhobh",
       },
       2: {
         id: 2,
@@ -38,6 +41,9 @@
         price: 510,
         numBeds: 6,
         numBaths: 4,
+        lng: -106.82924394518378,
+        lat: 39.19189367337145,
+        rh_franchise: "rhobh",
       },
     },
     reservations: {
@@ -54,9 +60,11 @@
       1: {
         id: 2,
         guestId: 2,
+        reviewerName: "Kyle",
         propertyId: 2,
         rating: 5,
         review: "My happy place! So fortunate to be able to visit here with my girlfriends and sister, though it may be a while before we return.",
+        reviewDate: "January 2022",
       },
     }
   },
