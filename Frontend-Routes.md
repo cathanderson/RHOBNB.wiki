@@ -1,19 +1,13 @@
 * `/`
-  * `Splash`
-* `/login`
-  * `SessionForm`
-* `/signup`
-  * `SessionForm`
-* `/properties`
-  * `PropertyIndex`
-* `/properties/:propertyId`
+  * `Splash/PropertiesIndex`
+* `/:rh_franchise`
+  * `PropertiesIndex`
+* `/properties/:id`
   * `PropertyShow`
     * `PropertyReviewsIndex`
     * `NewReservationForm`
-* `/users/:userId`
-  * `UserShow`
-    * `UserReviewsIndex`
-* `/reservations/:reservationId`
+* `/reservations/`
+  * `ReservationIndex`
+* `/reservations/:id`
   * `ReservationShow`
-* `/reservations/:reservationId/edit`
-  * `EditReservationForm`
+
